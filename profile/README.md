@@ -8,11 +8,12 @@ The goal is to establish a cooperative that develops and maintains open-source d
 
 We're developing a suite of interoperable software built around self-sovereign identity and open standards:
 
-- **Anchor**: A distributed identity ledger intended to be operated by democratically elected validators.
-- **Charter**: A credential issuance platform that makes issuing verifiable credentials simple and accessible.
+- **[Anchor](https://github.com/feron-id/anchor)**: A distributed identity ledger intended to be operated by democratically elected validators.
+- **[Charter](https://github.com/feron-id/charter)**: A credential issuance platform that makes issuing verifiable credentials simple and accessible.
 - **Apps**: Upcoming mobile applications for holding, presenting, and verifying credentials.
 
 While we're building our own ecosystem of tools, the intention is for anyone to be able to integrate our infrastructure into their own software. Everything we're building is open source.
 
 If you'd like to join us, [read this](https://github.com/feron-id/governance/blob/main/JOIN.md).
 
+💚
