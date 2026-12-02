@@ -14,6 +14,6 @@ We're developing a suite of interoperable software built around self-sovereign i
 
 While we're building our own ecosystem of tools, the intention is for anyone to be able to integrate our infrastructure into their own software. Everything we're building is open source.
 
-If you'd like to join us, [read this](https://github.com/feron-id/governance/blob/main/JOIN.md).
+If you'd like to join us, just [reach out](https://matrix.to/#/%23feron-id%3Amatrix.org).
 
 💚
