@@ -10,7 +10,7 @@ We're developing a suite of interoperable software built around self-sovereign i
 
 - **[Anchor](https://github.com/feron-id/anchor)**: A distributed identity ledger intended to be operated by democratically elected validators.
 - **[Charter](https://github.com/feron-id/charter)**: A credential issuance platform that makes issuing verifiable credentials simple and accessible.
-- **Apps**: Upcoming mobile applications for holding, presenting, and verifying credentials.
+- **[Feron ID](https://github.com/feron-id/app)**: The mobile application for holding, presenting, and verifying credentials.
 
 While we're building our own ecosystem of tools, the intention is for anyone to be able to integrate our infrastructure into their own software. Everything we're building is open source.
 
