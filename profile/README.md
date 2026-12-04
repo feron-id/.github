@@ -22,6 +22,6 @@ We want to support zero-knowledge proofs so you could show the organizers just w
 
 While we're building our own ecosystem of tools, the intention is for anyone to be able to integrate our infrastructure into their own software. Everything we're building is open source.
 
-If you'd like to join us, start by [saying hello on Matrix](https://matrix.to/#/%23feron-id%3Amatrix.org).
+If you'd like to join us, start by [filling out our application](https://tally.so/r/OQ5x5M).
 
 💚
