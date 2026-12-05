@@ -4,8 +4,6 @@ We believe digital identity is too important to be dependent on any single compa
 
 The goal is to establish a cooperative that develops and maintains open-source digital identity infrastructure as a public good. Members will have an equal voice in the governance of the cooperative, regardless of how much money they've contributed.
 
-The [draft founding rules](https://github.com/feron-id/governance/blob/founding-governance/proposals/founding-governance.md) describe how the cooperative would work and what needs to happen before it launches.
-
 ### What we're building
 
 We're developing a suite of interoperable software built around self-sovereign identity and open standards:
